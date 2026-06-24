@@ -9,10 +9,7 @@ tags:
   - AI
   - Sustainability
 featured: true
-links:
-  - icon: globe-alt
-    name: ESB-AI-Lab
-    url: https://github.com/ESB-AI-Lab
+links: []
 ---
 
 ## Overview

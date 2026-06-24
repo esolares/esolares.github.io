@@ -13,7 +13,7 @@ links:
   - icon: newspaper
     icon_pack: fas
     name: SDSC Press Release
-    url: https://www.sdsc.edu/news/2023/PR20230905_avocado_genome.html
+    url: https://www.sdsc.edu/news/2024/PR20240223_maize.html
   - icon: newspaper
     icon_pack: fas
     name: ACCESS-CI Feature

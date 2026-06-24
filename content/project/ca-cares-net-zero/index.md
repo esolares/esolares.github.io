@@ -9,11 +9,7 @@ tags:
   - Sustainability
   - IoT
 featured: true
-links:
-  - icon: github
-    icon_pack: fab
-    name: Lu'um AI Labs
-    url: https://github.com/ESB-AI-Lab
+links: []
 ---
 
 ## Overview

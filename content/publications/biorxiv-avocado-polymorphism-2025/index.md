@@ -30,7 +30,7 @@ featured: true
 
 links:
   - name: Preprint
-    url: https://doi.org/10.1101/2025.12.22.695989
+    url: https://doi.org/10.64898/2025.12.22.695989
 
 projects:
   - avocado-genome

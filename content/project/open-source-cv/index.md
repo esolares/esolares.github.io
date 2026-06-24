@@ -11,8 +11,16 @@ featured: false
 links:
   - icon: github
     icon_pack: fab
-    name: Code
-    url: https://github.com/ESB-AI-Lab
+    name: CVTraining
+    url: https://github.com/ESB-AI-Lab/CVTraining
+  - icon: github
+    icon_pack: fab
+    name: DynamicDL
+    url: https://github.com/ESB-AI-Lab/DynamicDL
+  - icon: github
+    icon_pack: fab
+    name: DynamicDL-Headless
+    url: https://github.com/ESB-AI-Lab/DynamicDL-Headless
 ---
 
 ## Overview
