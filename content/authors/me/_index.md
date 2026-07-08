@@ -20,16 +20,14 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Lecturer in Computer Science & Data Science
+role: Executive Director, ESB AI Lab Corporation
 
 # Organizations/Affiliations to display in Biography block
 organizations:
-  - name: UC San Diego
-    url: https://ucsd.edu/
-  - name: Halicioglu Data Science Institute
-    url: https://datascience.ucsd.edu/
-  - name: CSE Department
-    url: https://cse.ucsd.edu/
+  - name: ESB AI Lab Corporation
+    url: https://esbailab.org
+  - name: EdgeConsults, LLC
+    url: https://edgeconsults.com
 
 # Social network links
 profiles:
@@ -86,15 +84,15 @@ education:
     summary: ''
 
 work:
-  - position: Lecturer
+  - position: Lecturer (former)
     company_name: UC San Diego - CSE & Halicioglu Data Science Institute
     company_url: https://ucsd.edu/
     company_logo: ''
     date_start: 2023-09-01
-    date_end: ''
+    date_end: 2026-06-30
     summary: |
-      Teaching DSC 232R: Big Data Analytics Using Spark and CSE 150A: Intro to AI - Probabilistic Learning.
-      Conducting research in AI for climate-resilient agriculture and computational genomics.
+      Taught DSC 232R: Big Data Analytics Using Spark and CSE 150A: Intro to AI - Probabilistic Learning.
+      Conducted research in AI for climate-resilient agriculture and computational genomics.
   - position: Executive Director
     company_name: ESB AI Lab Corporation
     company_url: https://esbailab.org
@@ -209,9 +207,9 @@ awards:
 
 ## About Me
 
-I am a Lecturer in Computer Science & Engineering and the Halicioglu Data Science Institute at UC San Diego. My research focuses on **harnessing AI and bioinformatics to ensure food security and species conservation** in the face of climate change.
+I am the Executive Director of [ESB AI Lab Corporation](https://esbailab.org), a California 501(c)(3) nonprofit advancing research in artificial intelligence, machine learning, computer vision, and genomics for the public benefit. I also lead [EdgeConsults, LLC](https://edgeconsults.com), providing independent consulting in bioinformatics and applied AI/ML. Previously, I was a Lecturer in Computer Science & Engineering and the Halicioglu Data Science Institute at UC San Diego.
 
-I leverage machine learning, computer vision, and high-performance computing to analyze large-scale genomic datasets and develop predictive models for agriculture and conservation. My work has been published in high-impact journals including *Nature Plants*, *PNAS*, *Genome Research*, and *G3: Genes|Genomes|Genetics* (h-index: 7).
+My research focuses on **harnessing AI and bioinformatics to ensure food security and species conservation** in the face of climate change. I leverage machine learning, computer vision, and high-performance computing to analyze large-scale genomic datasets and develop predictive models for agriculture and conservation. My work has been published in high-impact journals including *Nature Plants*, *PNAS*, *Genome Research*, and *G3: Genes|Genomes|Genetics* (h-index: 7).
 
 **Current Projects:**
 - **AI-Assisted Sturgeon Sex Determination** (active USDA NIFA grant): Developing computer vision models to revolutionize sustainable aquaculture

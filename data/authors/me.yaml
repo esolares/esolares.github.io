@@ -12,7 +12,7 @@ postnominals:
   - PhD
 status:
   icon: ""
-role: Lecturer in Computer Science & Data Science
+role: Executive Director, ESB AI Lab Corporation
 bio: |
   I am a computational biologist and data scientist bridging artificial intelligence,
   evolutionary genomics, and climate-resilient agriculture. My research leverages
@@ -22,10 +22,10 @@ bio: |
   tools and methods that advance both computational science and real-world applications.
 
 affiliations:
-  - name: UC San Diego - CSE Department
-    url: https://cse.ucsd.edu/
-  - name: Halicioglu Data Science Institute
-    url: https://datascience.ucsd.edu/
+  - name: ESB AI Lab Corporation
+    url: https://esbailab.org
+  - name: EdgeConsults, LLC
+    url: https://edgeconsults.com
 
 links:
   - icon: at-symbol
@@ -74,11 +74,12 @@ education:
     end: 2014-06-15
 
 experience:
-  - role: Lecturer
+  - role: Lecturer (former)
     org: UC San Diego - CSE & Halicioglu Data Science Institute
     start: 2023-01-01
+    end: 2026-06-30
     summary: |
-      Teaching DSC 232R: Big Data Analytics Using Spark and CSE 150A: Intro to AI.
+      Taught DSC 232R: Big Data Analytics Using Spark and CSE 150A: Intro to AI.
       Forging a Sustainable Future: Harnessing Bioinformatics and AI to Ensure Food Security and Species Rescue in the Face of a Changing Climate.
   - role: Executive Director
     org: ESB AI Lab Corporation
