@@ -44,7 +44,9 @@ hugoblox:
     colors_light:
       primary: "#1e40af"                # Deep professional blue
       secondary: "#0369a1"              # Sky blue accent
-    colors_dark: {}
+    colors_dark:
+      primary: "#60a5fa"
+      secondary: "#38bdf8"
     # Optional: Semantic surface color overrides
     surfaces:
       background: "#ffffff"             # Clean white background
@@ -93,7 +95,7 @@ hugoblox:
     # Feature toggles
     search: true
     theme_toggle: true
-    theme_picker: true
+    theme_picker: false
     language_switcher: true
     # Call-to-action button
     cta:
