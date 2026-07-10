@@ -33,30 +33,20 @@ hugoblox:
   theme:
     # Mode: 'light', 'dark', or 'system' (follows OS preference)
     mode: light
-    # Theme pack: name from data/themes/ or { light: "x", dark: "y" } for mix-and-match
-    pack: "default"
+    # Theme pack with proper light and dark surface definitions
+    pack: "professional"
     # Optional: Override theme pack colors
     colors:
-      primary: "slate"                  # Professional slate blue
-      secondary: "sky"                  # Subtle accent
-      neutral: "slate"                  # Clean gray tones
-    # Optional: Mode-specific color overrides
+      primary: "slate"
+      secondary: "sky"
+      neutral: "slate"
+    # Mode-specific color overrides
     colors_light:
-      primary: "#1e40af"                # Deep professional blue
-      secondary: "#0369a1"              # Sky blue accent
+      primary: "#1e40af"
+      secondary: "#0369a1"
     colors_dark:
       primary: "#60a5fa"
       secondary: "#38bdf8"
-    # Optional: Semantic surface color overrides
-    surfaces:
-      background: "#ffffff"             # Clean white background
-      foreground: "#1e293b"             # Dark slate text
-      header:
-        background: "#ffffff"           # White header
-        foreground: "#1e293b"           # Dark text
-      footer:
-        background: "#f8fafc"           # Very light gray footer
-        foreground: "#475569"           # Medium gray text
 
   # ────────────────────────────────────────────────────────────────────────────
   # TYPOGRAPHY
